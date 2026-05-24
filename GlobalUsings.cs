@@ -1,0 +1,12 @@
+global using Microsoft.AspNetCore.Mvc;
+global using Microsoft.AspNetCore.Authorization;
+global using Microsoft.AspNetCore.Identity;
+global using Microsoft.EntityFrameworkCore;
+global using Practical19.Models;
+global using Practical19.ViewModels;
+global using Practical19.Data;
+global using Practical19.Services.Interfaces;
+global using Practical19.Services.Implementations;
+global using System.ComponentModel.DataAnnotations;
+global using System.Diagnostics;
+global using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
